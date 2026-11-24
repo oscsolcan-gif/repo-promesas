@@ -1,0 +1,76 @@
+/* Estilos básicos de la práctica de promesas */
+
+/* Fuente y fondo generales de la página */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    margin: 0;
+}
+
+/* Cabecera centrada con fondo oscuro */
+#paginaDeusarios {
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Contenido principal centrado */
+main {
+    max-width: 500px;
+    margin: 30px auto;
+    text-align: center;
+}
+
+/* Botón de pedir usuario */
+#boton {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 30px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+/* El botón cambia de color al pasar el ratón por encima */
+#boton:hover {
+    background-color: #2980b9;
+}
+
+/* El botón se ve apagado mientras la promesa espera (está desactivado) */
+#boton:disabled {
+    background-color: #95a5a6;
+    cursor: wait;
+}
+
+/* Contenedor donde se muestran los datos */
+#pedirUsuario {
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin-top: 20px;
+    padding: 15px;
+    min-height: 60px;
+    text-align: left;
+}
+
+/* Lista sin viñetas */
+#pedirUsuario ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* Cada dato (nombre y correo) con un poco de espacio */
+#pedirUsuario li {
+    padding: 4px 0;
+}
+
+/* Mensaje de error en rojo */
+#mensajeError {
+    color: red;
+    font-weight: bold;
+    margin: 0;
+}
+

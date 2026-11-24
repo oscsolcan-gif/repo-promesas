@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/main.css">
+    <title>Información del Usuario</title>
+</head>
+
+<body>
+
+    <!-- Cabecera con el título de la página -->
+    <header id="paginaDeusarios">
+        <h1>INFORMACIÓN DE USUARIO</h1>
+    </header>
+
+    <main>
+
+        <section>
+            <!-- Botón que, al hacer clic, solicita los datos del usuario (lo escucha js/main.js) -->
+            <button id="boton" type="button">USUARIO</button>
+
+            <!-- Contenedor donde se muestra la información del usuario o el mensaje de error -->
+            <div id="pedirUsuario">
+
+                <ul>
+                    <!-- Aquí se escribe el nombre -->
+                    <li id="pedirNombre"></li>
+                    <!-- Aquí se escribe el correo -->
+                    <li id="pedirCorreo"></li>
+                </ul>
+
+                <!-- Aquí se escribe el mensaje de error si la promesa se rechaza -->
+                <p id="mensajeError"></p>
+
+            </div>
+
+        </section>
+
+        <!-- Script de la práctica (al final para que el HTML ya exista cuando se ejecute) -->
+        <script src="js/main.js"></script>
+    </main>
+
+</body>
+
+</html>
