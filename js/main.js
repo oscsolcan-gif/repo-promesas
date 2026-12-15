@@ -1,5 +1,5 @@
 // Práctica Promesas (2.9): simulador de consulta a una API.
-// Enunciado: fs_ft_octubre_26/02-modulo2-javascript-avanzado/2.9-practica-promesas.md
+// Enunciado: práctica de promesas (módulo 2 del curso)
 
 // ---------- Elementos del DOM ----------
 
